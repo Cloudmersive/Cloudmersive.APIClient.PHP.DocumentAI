@@ -6,8 +6,8 @@ Invoke-WebRequest -Uri 'https://api.cloudmersive.com/document-ai/docs/v1/swagger
 
 & java -jar swagger-codegen-cli.jar generate -i .\documentai-api-swagger.json -l php -c packageconfig.json
 #(Get-Content ./client/package.json).replace('v1', '1.0.1') | Set-Content ./client/package.json
-Copy-Item ./cloudmersive_barcode_api_client/* -Destination . -Recurse -Force
-Remove-Item –path ./cloudmersive_barcode_api_client –recurse
+Copy-Item ./cloudmersive_documentai_api_client/* -Destination . -Recurse -Force
+Remove-Item –path ./cloudmersive_documentai_api_client –recurse
 
 # Bug fix
 
