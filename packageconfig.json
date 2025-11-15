@@ -1,9 +1,9 @@
 ﻿{
     "artifactVersion": "3.2.0",
     "gitUserId": "Cloudmersive",
-    "gitRepoId": "Cloudmersive.APIClient.PHP.Barcode",
+    "gitRepoId": "Cloudmersive.APIClient.PHP.DocumentAI",
     "composerVendorName": "cloudmersive",
-    "composerProjectName": "cloudmersive_barcode_api_client",
-    "packagePath": "cloudmersive_barcode_api_client"
+    "composerProjectName": "cloudmersive_documentai_api_client",
+    "packagePath": "cloudmersive_documentai_api_client"
 
 }
