@@ -1,6 +1,6 @@
 # Swagger\Client\RunBatchJobApi
 
-All URIs are relative to *https://localhost*
+All URIs are relative to *https://api.cloudmersive.com*
 
 Method | HTTP request | Description
 ------------- | ------------- | -------------
@@ -16,7 +16,7 @@ Method | HTTP request | Description
 
 Extract All Fields and Tables of Data from a Document using AI as a Batch Job
 
-Creates an async batch job for processing a large document as an AI batch job.  Extract all Fields and Tables, comprised of rows and columns of data, from a document using AI.  Input document formats supported include DOCX, PDF, PNG and JPG.
+Creates an async batch job for processing a large document as an AI batch job.  Extract all Fields and Tables, comprised of rows and columns of data, from a document using AI.  Input document formats supported include DOCX, PDF, PNG and JPG.  Requires Managed Instance or Private Cloud deployment.
 
 ### Example
 ```php
@@ -73,7 +73,7 @@ Name | Type | Description  | Notes
 
 Extract Classification or Category from a Document using AI as a Batch Job
 
-Creates an async batch job for processing a large document as an AI batch job.  Extract Classification or Category (e.g. Invoice, Receipt, Tax Form, or Form 1040, Form 1040 EZ, etc.) from a document using AI.  Input document formats supported include DOCX, PDF, PNG and JPG.
+Creates an async batch job for processing a large document as an AI batch job.  Extract Classification or Category (e.g. Invoice, Receipt, Tax Form, or Form 1040, Form 1040 EZ, etc.) from a document using AI.  Input document formats supported include DOCX, PDF, PNG and JPG.  Requires Managed Instance or Private Cloud deployment.
 
 ### Example
 ```php
@@ -132,7 +132,7 @@ Name | Type | Description  | Notes
 
 Extract Field Values from a Document using Advanced AI as a Batch Job
 
-Creates an async batch job for processing a large document as an AI batch job.  Extract Field Values (e.g. Invoice Number, Invoice Date, Business Card Phone Number, etc.) from a document using Advanced AI.  Input document formats supported include DOCX, PDF, PNG and JPG.
+Creates an async batch job for processing a large document as an AI batch job.  Extract Field Values (e.g. Invoice Number, Invoice Date, Business Card Phone Number, etc.) from a document using Advanced AI.  Input document formats supported include DOCX, PDF, PNG and JPG.  Requires Managed Instance or Private Cloud deployment.
 
 ### Example
 ```php
@@ -151,7 +151,7 @@ $apiInstance = new Swagger\Client\Api\RunBatchJobApi(
     $config
 );
 $recognition_mode = "recognition_mode_example"; // string | Optional; Recognition mode - Advanced (default) provides the highest accuracy but slower speed, while Normal provides faster response but lower accuracy for low quality images
-$body = new \Swagger\Client\Model\AdvancedExtractFieldsRequest(); // \Swagger\Client\Model\AdvancedExtractFieldsRequest | 
+$body = new \Swagger\Client\Model\AdvancedExtractFieldsRequest(); // \Swagger\Client\Model\AdvancedExtractFieldsRequest | Input document and parameters
 
 try {
     $result = $apiInstance->extractFieldsFromDocumentAdvancedBatchJob($recognition_mode, $body);
@@ -167,7 +167,7 @@ try {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
  **recognition_mode** | **string**| Optional; Recognition mode - Advanced (default) provides the highest accuracy but slower speed, while Normal provides faster response but lower accuracy for low quality images | [optional]
- **body** | [**\Swagger\Client\Model\AdvancedExtractFieldsRequest**](../Model/AdvancedExtractFieldsRequest.md)|  | [optional]
+ **body** | [**\Swagger\Client\Model\AdvancedExtractFieldsRequest**](../Model/AdvancedExtractFieldsRequest.md)| Input document and parameters | [optional]
 
 ### Return type
 
@@ -189,7 +189,7 @@ Name | Type | Description  | Notes
 
 Extract Text from a Document using AI as a Batch Job
 
-Creates an async batch job for processing a large document as an AI batch job.  Input document formats supported include DOCX, PDF, PNG and JPG.  Supports a wide range of languages.
+Creates an async batch job for processing a large document as an AI batch job.  Input document formats supported include DOCX, PDF, PNG and JPG.  Supports a wide range of languages.  Requires Managed Instance or Private Cloud deployment.
 
 ### Example
 ```php
@@ -264,7 +264,7 @@ $apiInstance = new Swagger\Client\Api\RunBatchJobApi(
     new GuzzleHttp\Client(),
     $config
 );
-$async_job_id = "async_job_id_example"; // string | 
+$async_job_id = "async_job_id_example"; // string | Job ID for the batch job to get the status of
 
 try {
     $result = $apiInstance->getAsyncJobStatus($async_job_id);
@@ -279,7 +279,7 @@ try {
 
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
- **async_job_id** | **string**|  | [optional]
+ **async_job_id** | **string**| Job ID for the batch job to get the status of | [optional]
 
 ### Return type
 

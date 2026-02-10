@@ -1,8 +1,8 @@
 <?php return array(
     'root' => array(
         'name' => 'cloudmersive/cloudmersive_documentai_api_client',
-        'pretty_version' => '3.2.0',
-        'version' => '3.2.0.0',
+        'pretty_version' => '3.2.1',
+        'version' => '3.2.1.0',
         'reference' => null,
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
@@ -11,8 +11,8 @@
     ),
     'versions' => array(
         'cloudmersive/cloudmersive_documentai_api_client' => array(
-            'pretty_version' => '3.2.0',
-            'version' => '3.2.0.0',
+            'pretty_version' => '3.2.1',
+            'version' => '3.2.1.0',
             'reference' => null,
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
